@@ -2,14 +2,14 @@
 
 ## Chat
 
-1. When listing several items (options, recommendations, steps, caveats
-   or similar) use numbered bullets that are unique across the whole
-   response, so that the user can refer to them easily. When a response
-   has more than one list, prefix each list's numbers with a letter
-   (A.1, A.2, then B.1, B.2), and number nested items after their
-   parent (1.1, A.1.1). Items from earlier in the conversation keep
-   their labels; new items get new labels that continue the existing
-   sequence.
+1. When listing several items (options, recommendations, steps, caveats or
+   similar) use numbered bullets, so that the user can refer to them
+   easily. Number only list items, not paragraphs of prose. To keep labels
+   unique across the conversation, prefix each list's numbers with a letter
+   (e.g. A.1, A.2, then B.1, B.2), and number nested items after their
+   parent (e.g. A.1.1). A new list takes the first letter not yet used in
+   the conversation. Items from earlier in the conversation keep their
+   labels.
 
 ## Formatting
 
