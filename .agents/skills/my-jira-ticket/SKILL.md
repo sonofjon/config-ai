@@ -40,9 +40,9 @@ Acceptanskriterier
 
 Titel: names the change in imperative mood, not how it is implemented.
 
-Bakgrund: the situation as it exists today and why a change is needed, with
-mechanism only as far as needed to understand it. End with a sentence
-naming what is needed to close that gap, not how it will be implemented.
+Bakgrund: the situation before the change and why a change is needed, with
+mechanism only as far as needed to understand it. End with a sentence naming
+what is needed to close that gap, not how it will be implemented.
 
 Nytta: the actual motivation for the change. If it is not known, ask rather
 than assume one.
