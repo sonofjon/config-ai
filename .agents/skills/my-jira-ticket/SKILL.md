@@ -38,8 +38,7 @@ Acceptanskriterier
 
 ## Section contents
 
-Titel: names the functional outcome of the change, not how it is
-implemented.
+Titel: names the change in imperative mood, not how it is implemented.
 
 Bakgrund: the situation as it exists today and why a change is needed, with
 mechanism only as far as needed to understand it. End with a sentence
