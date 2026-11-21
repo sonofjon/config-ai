@@ -48,5 +48,5 @@ Nytta: the actual motivation for the change. If it is not known, ask rather
 than assume one.
 
 Acceptanskriterier: observable outcomes, not implementation steps. If the
-project verifies changes in one environment before activating them in
+change needs to be verified in one environment before it is activated in
 another, end with a criterion saying so.
