@@ -62,7 +62,7 @@
 
 2. Don't include the data type in variable names, for example a string
    variable containing an address should be named `address`, not
-   `addess_str`; a class containing animal types should be named `Animals`,
+   `address_str`; a class containing animal types should be named `Animals`,
    not `AnimalsClass`.
 
 ## Documentation
@@ -108,7 +108,7 @@
 
 ### AI
 
-1. If an instructions, context or memory file (e.g. `AGENTS.md`,
+1. If an instruction, context or memory file (e.g. `AGENTS.md`,
    `CLAUDE.md`, `GEMINI.md`, `copilot-instructions.md` or similar) exists
    for the current project, always keep it up-to-date with any code changes
    applied.
