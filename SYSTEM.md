@@ -94,30 +94,15 @@
    third-person present (indicative) (e.g., 'Returns the user's full
    name.').
 
-### Commit Messages
-
-1. The same format rules apply to Git commits as for docstrings (specified
-   above): summary line less than 80 characters in imperative mood, body
-   in third-person present indicative.
-
-2. Additionally,
-
-    2.1 Prefix the summary line with the filename and a colon. If multiple
-    files are involved only include the key file of the commit and represent
-    the rest by three dots. Examples:
-
-    "file.txt: Update category with color"
-    "file.txt, ...: Update color categories everywhere"
-
-    2.2 Wrap all body lines at 72 characters.
-
-3. NEVER commit changes unless the user explicitly asks for it.
-
 ### Markdown
 
 1. Quote code identifiers with backticks: filenames, paths, functions,
    classes, variables, constants, or similar. Field and column names stay
    unquoted regardless of case style.
+
+## Version Control
+
+1. Do not create Git commits unless the user explicitly asks for it.
 
 ## Maintenance
 

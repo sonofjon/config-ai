@@ -8,7 +8,7 @@
       the harnessing, perhaps some of our detailed instructions are not
       helpful and potentially even confusing.
 
-- [ ] Should some of our instructions be converted into skills, for example
+- [x] Should some of our instructions be converted into skills, for example
       instructions for git committing?
 
 - [ ] Move path specific instructions to rules. See
