@@ -138,7 +138,7 @@
 
 1. Use the "Google Python Style Guide" for programming style.
 
-2. Respect Ruff rules: Q000
+2. Respect Ruff rule: Q000
 
 3. Import statements should always be placed at the top of a module, never
    inline in the code.
