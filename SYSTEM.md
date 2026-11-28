@@ -78,8 +78,8 @@
 3. When you rewrite or move code, never remove code comments that were
    present in the original code.
 
-4. Comments should describe the current code, not how the current code is
-   different from some earlier unknown state of the code.
+4. Comments should describe the current code, not how it differs from
+   earlier versions.
 
 ### Docstrings
 
