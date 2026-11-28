@@ -11,10 +11,15 @@
 - [x] Should some of our instructions be converted into skills, for example
       instructions for git committing?
 
-- [ ] Move path specific instructions to rules. See
+- [x] Move path specific instructions to rules. See
       https://code.claude.com/docs/en/best-practices,
       https://code.claude.com/docs/en/memory#path-specific-rules. Note that
       this applies to specific types of files, e.g. *.py, *.el etc.
+
+      Decision: Keep the language sections in `SYSTEM.md`. They are short,
+      and no path-specific format works for every LLM in use, since Codex
+      and Gemini CLI cannot scope instructions by file type. Moving the
+      sections would mean losing them there or maintaining a second copy.
 
 - [x] Quote code identifiers with backticks in the Markdown files, following
       the convention applied in the `tdm.anonymization.python` project
