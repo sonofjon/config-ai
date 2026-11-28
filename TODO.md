@@ -4,7 +4,7 @@
   "https://docs.github.com"
 ],
 
-- [ ] Shorten SYSTEM.md? Considering LLM's have evolved rapidly lately also
+- [x] Shorten SYSTEM.md? Considering LLM's have evolved rapidly lately also
       the harnessing, perhaps some of our detailed instructions are not
       helpful and potentially even confusing.
 

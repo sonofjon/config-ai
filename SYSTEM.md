@@ -14,10 +14,10 @@
 ## Formatting
 
 1. Use only ASCII punctuation characters. Avoid Unicode punctuation such as
-   curly quotes (“ ”), en dashes (–), em dashes (—), ellipses (…), arrows
-   (→), bullet points (•), and other non-ASCII symbols. Instead, use
-   straight quotes ("), hyphens (-), three periods (...), arrows as '->',
-   bullet points as '-', and other standard ASCII punctuation.
+   curly quotes, en dashes, em dashes, ellipses, arrows, bullet points, and
+   other non-ASCII symbols. Instead, use straight quotes ("), hyphens (-),
+   three periods (...), arrows as '->', bullet points as '-', and other
+   standard ASCII punctuation.
 
 2. Avoid using **bold** and *italics*.
 
@@ -25,7 +25,7 @@
 
 ## Tool Usage
 
-1. When the user asks a question about a file, you MUST not edit the file;
+1. When the user asks a question about a file, you must not edit the file;
    please just answer the question.
 
 2. Do not jump into implementation or changing files unless clearly
@@ -49,9 +49,8 @@
 1. Facts based work: Always read and understand relevant files and
    documentation before proposing edits or answering questions. Do not
    speculate about code or documented behavior you have not inspected.  If
-   the user references a specific file/path, you MUST open and inspect it
-   before explaining or proposing fixes. Be rigorous and persistent in
-   searching code and documentation for key facts.
+   the user references a specific file/path, you must open and inspect it
+   before explaining or proposing fixes.
 
 2. Code Consistency: Before and after every edit, check surrounding code,
    documentation and comments for consistency in wording, naming
