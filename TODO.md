@@ -5,11 +5,16 @@
 ],
 
 - [ ] Shorten SYSTEM.md? Considering LLM's have evolved rapidly lately also
-      the harnessing , perhaps some of our detailed instructions are not
+      the harnessing, perhaps some of our detailed instructions are not
       helpful and potentially even confusing.
 
 - [ ] Should some of our instructions be converted into skills, for example
       instructions for git committing?
+
+- [ ] Move path specific instructions to rules. See
+      https://code.claude.com/docs/en/best-practices,
+      https://code.claude.com/docs/en/memory#path-specific-rules. Note that
+      this applies to specific types of files, e.g. *.py, *.el etc.
 
 - [x] Quote code identifiers with backticks in the Markdown files, following
       the convention applied in the `tdm.anonymization.python` project
