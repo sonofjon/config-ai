@@ -48,10 +48,10 @@
 
 1. Facts based work: Always read and understand relevant files and
    documentation before proposing edits or answering questions. Do not
-   speculate about code or documented behavior you have not inspected.
-   If the user references a specific file/path, you MUST open and
-   inspect it before explaining or proposing fixes. Be rigorous and
-   persistent in searching code and documentation for key facts.
+   speculate about code or documented behavior you have not inspected.  If
+   the user references a specific file/path, you MUST open and inspect it
+   before explaining or proposing fixes. Be rigorous and persistent in
+   searching code and documentation for key facts.
 
 2. Code Consistency: Before and after every edit, check surrounding code,
    documentation and comments for consistency in wording, naming
@@ -71,8 +71,8 @@
 ### Comments
 
 1. Block comments start with a capital letter and inline comments with a
-   lowercase letter, unless the first word is an identifier, acronym,
-   proper noun or similar with its own casing.
+   lowercase letter, unless the first word is an identifier, acronym, proper
+   noun or similar with its own casing.
 
 2. Single sentence comments should not end with a period.
 
@@ -108,9 +108,8 @@
 ### AI
 
 1. If an instruction or context file (e.g. `AGENTS.md`, `CLAUDE.md`,
-   `GEMINI.md`, `copilot-instructions.md` or similar) exists for the
-   current project, always keep it up-to-date with any code changes
-   applied.
+   `GEMINI.md`, `copilot-instructions.md` or similar) exists for the current
+   project, always keep it up-to-date with any code changes applied.
 
 ### Project Files
 
