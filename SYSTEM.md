@@ -39,7 +39,8 @@
    stylistic updates beyond the user's instructions. For example, for a
    coding task this means: Do not refactor, rename variables, reorder code,
    delete comments, shorten or remove docstrings, or improve formatting,
-   unless the user explicitly asks for it.
+   unless the user explicitly asks for it. Updates required by the
+   Maintenance section count as part of the requested change.
 
 # Programming
 
@@ -69,18 +70,16 @@
 
 ### Comments
 
-1. Block comments start with a capital letter; inline comments start with
-   a lowercase letter.
+1. Block comments start with a capital letter and inline comments with a
+   lowercase letter, unless the first word is an identifier, acronym,
+   proper noun or similar with its own casing.
 
-2. Either rule yields to the first word's own casing when that word is an
-   identifier, acronym, proper noun or similar.
+2. Single sentence comments should not end with a period.
 
-3. Single sentence comments should not end with a period.
-
-4. When you rewrite or move code, never remove code comments that were
+3. When you rewrite or move code, never remove code comments that were
    present in the original code.
 
-5. Comments should describe the current code, not how the current code is
+4. Comments should describe the current code, not how the current code is
    different from some earlier unknown state of the code.
 
 ### Docstrings
@@ -108,9 +107,9 @@
 
 ### AI
 
-1. If an instruction, context or memory file (e.g. `AGENTS.md`,
-   `CLAUDE.md`, `GEMINI.md`, `copilot-instructions.md` or similar) exists
-   for the current project, always keep it up-to-date with any code changes
+1. If an instruction or context file (e.g. `AGENTS.md`, `CLAUDE.md`,
+   `GEMINI.md`, `copilot-instructions.md` or similar) exists for the
+   current project, always keep it up-to-date with any code changes
    applied.
 
 ### Project Files
@@ -138,11 +137,12 @@
 
 1. Use the "Google Python Style Guide" for programming style.
 
-2. Respect Ruff rule: Q000
+2. Don't use type annotations in function definitions.
 
-3. Import statements should always be placed at the top of a module, never
+3. Don't document exceptions ("Raises") in function docstrings.
+
+4. Import statements should always be placed at the top of a module, never
    inline in the code.
 
-4. Don't use type annotations in function definitions.
+5. Respect Ruff rule: Q000
 
-5. Don't document exceptions ("Raises") in function docstrings.
