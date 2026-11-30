@@ -17,4 +17,8 @@ description: Format Git commit messages. Use whenever committing changes or
    "file.txt: Update category with color"
    "file.txt, ...: Update color categories everywhere"
 
-3. Wrap all body lines at 72 characters.
+3. Include the motivation for the change in the body, such as the problem it
+   solves or the principle it applies, unless the summary line or the rest
+   of the body already makes it evident.
+
+4. Wrap all body lines at 72 characters.
