@@ -120,10 +120,13 @@
 1. If a test suite exists for the current code project, always keep it
    up-to-date with any code changes applied.
 
-2. Before adding tests, read the existing test file to determine its
-   scope. Only add tests that are consistent with what is already covered
-   there. Do not add tests for a method or behavior simply because you
-   changed it - the existing scope determines what belongs.
+2. Test modules should cover basic behavior at an even level of detail;
+   scattered tests for special cases make them inconsistent, and testing
+   everything makes them large and hard to manage. Before adding tests,
+   read the existing test file, and add a test only if it fits the kind and
+   level of detail of the existing tests. That you changed or added code is
+   not by itself a reason to test it. Propose, rather than add, important
+   tests that do not fit.
 
 ## Languages
 
