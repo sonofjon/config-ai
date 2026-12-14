@@ -1,6 +1,7 @@
 ---
 name: my-jira-ticket
 description: Draft a Jira ticket in the user's fixed Swedish ticket format when the user asks for a "Jira ticket," "ticket," "Jira," or to write up a change for Jira.
+disable-model-invocation: true
 ---
 
 # Jira ticket
