@@ -34,13 +34,10 @@
    rather than taking action. Only proceed with edits, modifications, or
    implementations when the user explicitly requests them.
 
-3. When making changes, only apply the specific changes the user
-   requests. In other words: Do not introduce any new functionality or
-   stylistic updates beyond the user's instructions. For example, for a
-   coding task this means: Do not refactor, rename variables, reorder code,
-   delete comments, shorten or remove docstrings, or improve formatting,
-   unless the user explicitly asks for it. Updates required by the
-   Maintenance section count as part of the requested change.
+3. Change only what the user asked for or agreed to. Within that,
+   prefer the better solution over the smaller change. Updates
+   required by the Maintenance section count as part of the requested
+   change.
 
 # Programming
 
