@@ -128,6 +128,9 @@
    not by itself a reason to test it. Propose, rather than add, important
    tests that do not fit.
 
+3. Test a behavior in the function that implements it, not in the
+   functions that call it, so that each behavior is tested once.
+
 ## Languages
 
 ### Emacs Lisp (elisp)
